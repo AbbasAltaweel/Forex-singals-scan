@@ -8,11 +8,12 @@
       "sl": 1.4219153273271068,
       "tp1": 1.428384672672893,
       "tp2": 1.4316193453457862,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1795785445,
       "risk_dist": 0.003234672672893124,
-      "signal_message_id": 262
+      "signal_message_id": 262,
+      "effective_sl": 1.42515
     },
     "AUD/JPY": {
       "symbol": "AUD/JPY",
@@ -22,11 +23,26 @@
       "sl": 106.26160586383767,
       "tp1": 105.29651413616233,
       "tp2": 104.81396827232466,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1796025956,
       "risk_dist": 0.4825458638376716,
-      "signal_message_id": 265
+      "signal_message_id": 265,
+      "effective_sl": 105.77906
+    },
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "label": "GBP/USD",
+      "direction": "sell",
+      "entry": 1.30392,
+      "sl": 1.3072826189201292,
+      "tp1": 1.3005573810798707,
+      "tp2": 1.2971947621597413,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1796073676,
+      "risk_dist": 0.0033626189201292345,
+      "signal_message_id": 267
     }
   },
   "closed": [
@@ -518,7 +534,7 @@
     }
   ],
   "last_summary_date": "2026-11-30",
-  "last_heartbeat": 1796025971,
+  "last_heartbeat": 1796073691,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -723,7 +739,8 @@
     "Tokyo_2026-11-29": true,
     "London_2026-11-29": true,
     "New York_2026-11-29": true,
-    "London_2026-11-30": true
+    "London_2026-11-30": true,
+    "New York_2026-11-30": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
@@ -735,7 +752,7 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-11-25"
+      "date": "2026-11-30"
     },
     "USD/CAD": {
       "trend": "sell",
@@ -748,8 +765,8 @@
       "bucket": "2026-11-30-8"
     },
     "GBP/USD": {
-      "trend": "buy",
-      "bucket": "2026-11-25-20"
+      "trend": "sell",
+      "bucket": "2026-11-30-20"
     },
     "USD/CAD": {
       "trend": null,
