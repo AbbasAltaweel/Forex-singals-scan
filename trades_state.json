@@ -1,19 +1,5 @@
 {
   "trades": {
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "buy",
-      "entry": 1.31225,
-      "sl": 1.3073728660309878,
-      "tp1": 1.317127133969012,
-      "tp2": 1.322004267938024,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1795637183,
-      "risk_dist": 0.004877133969012126,
-      "signal_message_id": 686
-    },
     "USD/CAD": {
       "symbol": "USD/CAD",
       "label": "USD/CAD",
@@ -1064,10 +1050,19 @@
       "r": 0.5,
       "closed_at": 1796001740,
       "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1796034246,
+      "user_taken": null
     }
   ],
   "last_summary_date": "2026-11-30",
-  "last_heartbeat": 1796001763,
+  "last_heartbeat": 1796034261,
   "session_notices": {
     "London_2026-08-27": true,
     "New York_2026-08-27": true,
@@ -1359,7 +1354,8 @@
     "Sydney_2026-11-29": true,
     "Tokyo_2026-11-29": true,
     "London_2026-11-29": true,
-    "New York_2026-11-29": true
+    "New York_2026-11-29": true,
+    "London_2026-11-30": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-11-22",
