@@ -548,8 +548,8 @@
       "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-04",
-  "last_heartbeat": 1796399605,
+  "last_summary_date": "2026-12-07",
+  "last_heartbeat": 1796604447,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -759,7 +759,11 @@
     "London_2026-12-01": true,
     "London_2026-12-03": true,
     "London_2026-12-04": true,
-    "New York_2026-12-04": true
+    "New York_2026-12-04": true,
+    "Sydney_2026-12-06": true,
+    "Tokyo_2026-12-06": true,
+    "London_2026-12-06": true,
+    "New York_2026-12-06": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
@@ -771,7 +775,7 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-12-03"
+      "date": "2026-12-07"
     },
     "USD/CAD": {
       "trend": "sell",
@@ -784,8 +788,8 @@
       "bucket": "2026-12-04-4"
     },
     "GBP/USD": {
-      "trend": "sell",
-      "bucket": "2026-12-03-8"
+      "trend": null,
+      "bucket": "2026-12-07-0"
     },
     "USD/CAD": {
       "trend": null,
