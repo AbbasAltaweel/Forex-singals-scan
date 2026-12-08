@@ -8,11 +8,12 @@
       "sl": 106.52305048328357,
       "tp1": 105.28170951671642,
       "tp2": 104.66103903343284,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1796367669,
       "risk_dist": 0.6206704832835754,
-      "signal_message_id": 274
+      "signal_message_id": 274,
+      "effective_sl": 105.90238
     }
   },
   "closed": [
@@ -557,8 +558,8 @@
       "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-07",
-  "last_heartbeat": 1796683758,
+  "last_summary_date": "2026-12-08",
+  "last_heartbeat": 1796716638,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
