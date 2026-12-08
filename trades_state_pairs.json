@@ -1,19 +1,18 @@
 {
   "trades": {
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
-      "direction": "sell",
-      "entry": 105.90238,
-      "sl": 106.52305048328357,
-      "tp1": 105.28170951671642,
-      "tp2": 104.66103903343284,
-      "tp1_hit": true,
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "label": "GBP/USD",
+      "direction": "buy",
+      "entry": 1.30131,
+      "sl": 1.2977386026908269,
+      "tp1": 1.304881397309173,
+      "tp2": 1.308452794618346,
+      "tp1_hit": false,
       "trade_type": "Swing",
-      "opened_at": 1796367669,
-      "risk_dist": 0.6206704832835754,
-      "signal_message_id": 274,
-      "effective_sl": 105.90238
+      "opened_at": 1796759869,
+      "risk_dist": 0.0035713973091731077,
+      "signal_message_id": 282
     }
   },
   "closed": [
@@ -556,10 +555,19 @@
       "r": -1.0,
       "closed_at": 1796683751,
       "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1796759877,
+      "user_taken": null
     }
   ],
   "last_summary_date": "2026-12-08",
-  "last_heartbeat": 1796716638,
+  "last_heartbeat": 1796759884,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -776,7 +784,9 @@
     "New York_2026-12-06": true,
     "London_2026-12-07": true,
     "Sydney_2026-12-07": true,
-    "New York_2026-12-07": true
+    "New York_2026-12-07": true,
+    "London_2026-12-08": true,
+    "New York_2026-12-08": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
@@ -788,7 +798,7 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     "USD/CAD": {
       "trend": "sell",
@@ -801,8 +811,8 @@
       "bucket": "2026-12-04-4"
     },
     "GBP/USD": {
-      "trend": null,
-      "bucket": "2026-12-07-20"
+      "trend": "buy",
+      "bucket": "2026-12-08-16"
     },
     "USD/CAD": {
       "trend": "sell",
