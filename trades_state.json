@@ -1,5 +1,20 @@
 {
-  "trades": {},
+  "trades": {
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "label": "USD/CAD",
+      "direction": "buy",
+      "entry": 1.42663,
+      "sl": 1.4230819020916272,
+      "tp1": 1.430178097908373,
+      "tp2": 1.4337261958167458,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1796698238,
+      "risk_dist": 0.0035480979083728492,
+      "signal_message_id": 711
+    }
+  },
   "closed": [
     {
       "pair": "GOLD (XAU/USD)",
@@ -1091,8 +1106,8 @@
       "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-07",
-  "last_heartbeat": 1796648013,
+  "last_summary_date": "2026-12-08",
+  "last_heartbeat": 1796698260,
   "session_notices": {
     "London_2026-08-27": true,
     "New York_2026-08-27": true,
@@ -1399,7 +1414,10 @@
     "Tokyo_2026-12-06": true,
     "London_2026-12-06": true,
     "New York_2026-12-06": true,
-    "London_2026-12-07": true
+    "London_2026-12-07": true,
+    "Sydney_2026-12-07": true,
+    "Tokyo_2026-12-07": true,
+    "New York_2026-12-07": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-06",
@@ -1410,8 +1428,8 @@
       "date": "2026-12-07"
     },
     "USD/CAD": {
-      "trend": "sell",
-      "date": "2026-12-07"
+      "trend": null,
+      "date": "2026-12-08"
     },
     "GBP/USD": {
       "trend": "sell",
@@ -1424,8 +1442,8 @@
       "bucket": "2026-12-07-0"
     },
     "USD/CAD": {
-      "trend": "sell",
-      "bucket": "2026-12-07-12"
+      "trend": "buy",
+      "bucket": "2026-12-08-0"
     },
     "GBP/USD": {
       "trend": null,
