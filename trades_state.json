@@ -13,6 +13,34 @@
       "opened_at": 1796698238,
       "risk_dist": 0.0035480979083728492,
       "signal_message_id": 711
+    },
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "label": "GBP/USD",
+      "direction": "buy",
+      "entry": 1.30095,
+      "sl": 1.2977643718684397,
+      "tp1": 1.3041356281315604,
+      "tp2": 1.3073212562631207,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1796777001,
+      "risk_dist": 0.003185628131560314,
+      "signal_message_id": 714
+    },
+    "XAU/USD": {
+      "symbol": "XAU/USD",
+      "label": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "entry": 3768.33418,
+      "sl": 3802.2360493609613,
+      "tp1": 3734.4323106390384,
+      "tp2": 3700.530441278077,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1796777009,
+      "risk_dist": 33.90186936096143,
+      "signal_message_id": 715
     }
   },
   "closed": [
@@ -1106,8 +1134,8 @@
       "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-08",
-  "last_heartbeat": 1796738602,
+  "last_summary_date": "2026-12-09",
+  "last_heartbeat": 1796777023,
   "session_notices": {
     "London_2026-08-27": true,
     "New York_2026-08-27": true,
@@ -1419,7 +1447,9 @@
     "Tokyo_2026-12-07": true,
     "New York_2026-12-07": true,
     "London_2026-12-08": true,
-    "New York_2026-12-08": true
+    "New York_2026-12-08": true,
+    "Sydney_2026-12-08": true,
+    "Tokyo_2026-12-08": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-06",
@@ -1427,7 +1457,7 @@
   "daily_trend_cache": {
     "XAU/USD": {
       "trend": "buy",
-      "date": "2026-12-07"
+      "date": "2026-12-09"
     },
     "USD/CAD": {
       "trend": null,
@@ -1435,21 +1465,21 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-12-07"
+      "date": "2026-12-09"
     }
   },
   "h4_trend_cache": {
     "XAU/USD": {
-      "trend": null,
-      "bucket": "2026-12-07-0"
+      "trend": "sell",
+      "bucket": "2026-12-09-0"
     },
     "USD/CAD": {
       "trend": "buy",
       "bucket": "2026-12-08-0"
     },
     "GBP/USD": {
-      "trend": null,
-      "bucket": "2026-12-07-0"
+      "trend": "buy",
+      "bucket": "2026-12-09-0"
     }
   }
 }
