@@ -8,11 +8,12 @@
       "sl": 1.2977386026908269,
       "tp1": 1.304881397309173,
       "tp2": 1.308452794618346,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1796759869,
       "risk_dist": 0.0035713973091731077,
-      "signal_message_id": 282
+      "signal_message_id": 282,
+      "effective_sl": 1.30131
     },
     "AUD/JPY": {
       "symbol": "AUD/JPY",
@@ -27,6 +28,20 @@
       "opened_at": 1796790867,
       "risk_dist": 0.44216815144980615,
       "signal_message_id": 284
+    },
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "label": "USD/CAD",
+      "direction": "buy",
+      "entry": 1.42994,
+      "sl": 1.4250949158485866,
+      "tp1": 1.4347850841514134,
+      "tp2": 1.4396301683028268,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1796840638,
+      "risk_dist": 0.004845084151413381,
+      "signal_message_id": 286
     }
   },
   "closed": [
@@ -581,7 +596,7 @@
     }
   ],
   "last_summary_date": "2026-12-09",
-  "last_heartbeat": 1796790881,
+  "last_heartbeat": 1796840660,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -802,7 +817,9 @@
     "London_2026-12-08": true,
     "New York_2026-12-08": true,
     "Sydney_2026-12-08": true,
-    "Tokyo_2026-12-08": true
+    "Tokyo_2026-12-08": true,
+    "London_2026-12-09": true,
+    "New York_2026-12-09": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
@@ -817,8 +834,8 @@
       "date": "2026-12-08"
     },
     "USD/CAD": {
-      "trend": "sell",
-      "date": "2026-12-07"
+      "trend": "buy",
+      "date": "2026-12-09"
     }
   },
   "h4_trend_cache": {
@@ -831,8 +848,8 @@
       "bucket": "2026-12-08-16"
     },
     "USD/CAD": {
-      "trend": "sell",
-      "bucket": "2026-12-07-8"
+      "trend": "buy",
+      "bucket": "2026-12-09-16"
     }
   }
 }
