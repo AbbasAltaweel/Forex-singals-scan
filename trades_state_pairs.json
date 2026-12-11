@@ -1,18 +1,32 @@
 {
   "trades": {
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "label": "USD/CAD",
       "direction": "buy",
-      "entry": 106.12996,
-      "sl": 105.68779184855019,
-      "tp1": 106.5721281514498,
-      "tp2": 107.0142963028996,
+      "entry": 1.44018,
+      "sl": 1.4350046670960661,
+      "tp1": 1.445355332903934,
+      "tp2": 1.4505306658078676,
       "tp1_hit": false,
       "trade_type": "Swing",
-      "opened_at": 1796790867,
-      "risk_dist": 0.44216815144980615,
-      "signal_message_id": 284
+      "opened_at": 1796950197,
+      "risk_dist": 0.005175332903933905,
+      "signal_message_id": 289
+    },
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "label": "GBP/USD",
+      "direction": "sell",
+      "entry": 1.29108,
+      "sl": 1.2964785784638986,
+      "tp1": 1.2856814215361014,
+      "tp2": 1.2802828430722029,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1796950204,
+      "risk_dist": 0.005398578463898573,
+      "signal_message_id": 290
     }
   },
   "closed": [
@@ -582,10 +596,19 @@
       "r": 0.5,
       "closed_at": 1796888724,
       "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1796950213,
+      "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-10",
-  "last_heartbeat": 1796888731,
+  "last_summary_date": "2026-12-11",
+  "last_heartbeat": 1796950220,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -808,7 +831,11 @@
     "Sydney_2026-12-08": true,
     "Tokyo_2026-12-08": true,
     "London_2026-12-09": true,
-    "New York_2026-12-09": true
+    "New York_2026-12-09": true,
+    "Sydney_2026-12-10": true,
+    "Tokyo_2026-12-10": true,
+    "London_2026-12-10": true,
+    "New York_2026-12-10": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
@@ -820,11 +847,11 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-12-08"
+      "date": "2026-12-11"
     },
     "USD/CAD": {
       "trend": "buy",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     }
   },
   "h4_trend_cache": {
@@ -833,12 +860,12 @@
       "bucket": "2026-12-09-4"
     },
     "GBP/USD": {
-      "trend": "buy",
-      "bucket": "2026-12-08-16"
+      "trend": "sell",
+      "bucket": "2026-12-11-0"
     },
     "USD/CAD": {
       "trend": "buy",
-      "bucket": "2026-12-09-16"
+      "bucket": "2026-12-11-0"
     }
   }
 }
