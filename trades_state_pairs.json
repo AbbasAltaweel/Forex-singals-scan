@@ -8,11 +8,13 @@
       "sl": 1.2939523347655861,
       "tp1": 1.287487665234414,
       "tp2": 1.284255330468828,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1797213835,
       "risk_dist": 0.0032323347655860424,
-      "signal_message_id": 293
+      "signal_message_id": 293,
+      "effective_sl": 1.2882957489258104,
+      "trail_hit": true
     },
     "AUD/JPY": {
       "symbol": "AUD/JPY",
@@ -22,11 +24,26 @@
       "sl": 105.60550650212215,
       "tp1": 104.43927349787785,
       "tp2": 103.85615699575568,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1797213851,
       "risk_dist": 0.5831165021221523,
-      "signal_message_id": 294
+      "signal_message_id": 294,
+      "effective_sl": 105.02239
+    },
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "label": "USD/CAD",
+      "direction": "buy",
+      "entry": 1.44265,
+      "sl": 1.4379658590855595,
+      "tp1": 1.4473341409144405,
+      "tp2": 1.452018281828881,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1797268588,
+      "risk_dist": 0.004684140914440471,
+      "signal_message_id": 296
     }
   },
   "closed": [
@@ -626,7 +643,7 @@
     }
   ],
   "last_summary_date": "2026-12-14",
-  "last_heartbeat": 1797213858,
+  "last_heartbeat": 1797268603,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -859,7 +876,9 @@
     "Sydney_2026-12-13": true,
     "Tokyo_2026-12-13": true,
     "London_2026-12-13": true,
-    "New York_2026-12-13": true
+    "New York_2026-12-13": true,
+    "London_2026-12-14": true,
+    "New York_2026-12-14": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
@@ -875,7 +894,7 @@
     },
     "USD/CAD": {
       "trend": "buy",
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     }
   },
   "h4_trend_cache": {
@@ -889,7 +908,7 @@
     },
     "USD/CAD": {
       "trend": "buy",
-      "bucket": "2026-12-11-0"
+      "bucket": "2026-12-14-16"
     }
   }
 }
