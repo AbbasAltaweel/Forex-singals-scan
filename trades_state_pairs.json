@@ -1,36 +1,5 @@
 {
   "trades": {
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "sell",
-      "entry": 1.29072,
-      "sl": 1.2939523347655861,
-      "tp1": 1.287487665234414,
-      "tp2": 1.284255330468828,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1797213835,
-      "risk_dist": 0.0032323347655860424,
-      "signal_message_id": 293,
-      "effective_sl": 1.2882957489258104,
-      "trail_hit": true
-    },
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
-      "direction": "sell",
-      "entry": 105.02239,
-      "sl": 105.60550650212215,
-      "tp1": 104.43927349787785,
-      "tp2": 103.85615699575568,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1797213851,
-      "risk_dist": 0.5831165021221523,
-      "signal_message_id": 294,
-      "effective_sl": 105.02239
-    },
     "USD/CAD": {
       "symbol": "USD/CAD",
       "label": "USD/CAD",
@@ -640,10 +609,28 @@
       "r": -1.0,
       "closed_at": 1797004570,
       "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.75,
+      "closed_at": 1797340971,
+      "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1797340985,
+      "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-14",
-  "last_heartbeat": 1797268603,
+  "last_summary_date": "2026-12-15",
+  "last_heartbeat": 1797340992,
   "session_notices": {
     "London_2026-09-25": true,
     "New York_2026-09-25": true,
@@ -878,7 +865,9 @@
     "London_2026-12-13": true,
     "New York_2026-12-13": true,
     "London_2026-12-14": true,
-    "New York_2026-12-14": true
+    "New York_2026-12-14": true,
+    "London_2026-12-15": true,
+    "New York_2026-12-15": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
