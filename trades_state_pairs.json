@@ -1,36 +1,5 @@
 {
-  "trades": {
-    "USD/CAD": {
-      "symbol": "USD/CAD",
-      "label": "USD/CAD",
-      "direction": "buy",
-      "entry": 1.44265,
-      "sl": 1.4379658590855595,
-      "tp1": 1.4473341409144405,
-      "tp2": 1.452018281828881,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1797268588,
-      "risk_dist": 0.004684140914440471,
-      "signal_message_id": 296,
-      "effective_sl": 1.44265
-    },
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
-      "direction": "sell",
-      "entry": 103.9458,
-      "sl": 104.42369622953485,
-      "tp1": 103.46790377046516,
-      "tp2": 102.9900075409303,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1797403317,
-      "risk_dist": 0.4778962295348492,
-      "signal_message_id": 300,
-      "effective_sl": 103.9458
-    }
-  },
+  "trades": {},
   "closed": [
     {
       "pair": "AUD/JPY",
@@ -652,6 +621,24 @@
       "r": 0.5,
       "closed_at": 1797442532,
       "user_taken": null
+    },
+    {
+      "pair": "USD/CAD",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1797464015,
+      "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1797464023,
+      "user_taken": null
     }
   ],
   "last_summary_date": "2026-12-16",
@@ -894,7 +881,8 @@
     "London_2026-12-15": true,
     "New York_2026-12-15": true,
     "London_2026-12-16": true,
-    "New York_2026-12-16": true
+    "New York_2026-12-16": true,
+    "Sydney_2026-12-16": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
