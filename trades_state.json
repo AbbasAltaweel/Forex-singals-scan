@@ -1,19 +1,5 @@
 {
   "trades": {
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "sell",
-      "entry": 1.27475,
-      "sl": 1.2800307771746542,
-      "tp1": 1.269469222825346,
-      "tp2": 1.2641884456506918,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1797523119,
-      "risk_dist": 0.005280777174654139,
-      "signal_message_id": 737
-    },
     "XAU/USD": {
       "symbol": "XAU/USD",
       "label": "GOLD (XAU/USD)",
@@ -1231,10 +1217,19 @@
       "r": -1.0,
       "closed_at": 1797523127,
       "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1797568786,
+      "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-17",
-  "last_heartbeat": 1797523141,
+  "last_summary_date": "2026-12-18",
+  "last_heartbeat": 1797568793,
   "session_notices": {
     "London_2026-08-27": true,
     "New York_2026-08-27": true,
@@ -1570,7 +1565,8 @@
     "Tokyo_2026-12-16": true,
     "London_2026-12-17": true,
     "New York_2026-12-17": true,
-    "Sydney_2026-12-17": true
+    "Sydney_2026-12-17": true,
+    "Tokyo_2026-12-17": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-06",
