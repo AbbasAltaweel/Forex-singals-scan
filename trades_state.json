@@ -14,19 +14,19 @@
       "risk_dist": 0.0034549719408116797,
       "signal_message_id": 740
     },
-    "XAU/USD": {
-      "symbol": "XAU/USD",
-      "label": "GOLD (XAU/USD)",
-      "direction": "sell",
-      "entry": 3649.1651,
-      "sl": 3690.323688570132,
-      "tp1": 3608.006511429868,
-      "tp2": 3566.8479228597357,
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "label": "GBP/USD",
+      "direction": "buy",
+      "entry": 1.27851,
+      "sl": 1.2756398665647746,
+      "tp1": 1.2813801334352255,
+      "tp2": 1.284250266870451,
       "tp1_hit": false,
       "trade_type": "Swing",
-      "opened_at": 1797611945,
-      "risk_dist": 41.158588570132,
-      "signal_message_id": 744
+      "opened_at": 1797813408,
+      "risk_dist": 0.0028701334352254637,
+      "signal_message_id": 747
     }
   },
   "closed": [
@@ -1235,10 +1235,19 @@
       "r": -1.0,
       "closed_at": 1797590971,
       "user_taken": null
+    },
+    {
+      "pair": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "time_exit",
+      "r": -0.87,
+      "closed_at": 1797813401,
+      "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-18",
-  "last_heartbeat": 1797611953,
+  "last_summary_date": "2026-12-21",
+  "last_heartbeat": 1797813423,
   "session_notices": {
     "London_2026-08-27": true,
     "New York_2026-08-27": true,
@@ -1577,7 +1586,11 @@
     "Sydney_2026-12-17": true,
     "Tokyo_2026-12-17": true,
     "London_2026-12-18": true,
-    "New York_2026-12-18": true
+    "New York_2026-12-18": true,
+    "Sydney_2026-12-20": true,
+    "Tokyo_2026-12-20": true,
+    "London_2026-12-20": true,
+    "New York_2026-12-20": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-20",
@@ -1593,7 +1606,7 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-12-17"
+      "date": "2026-12-21"
     }
   },
   "h4_trend_cache": {
@@ -1606,8 +1619,8 @@
       "bucket": "2026-12-17-20"
     },
     "GBP/USD": {
-      "trend": "sell",
-      "bucket": "2026-12-17-12"
+      "trend": null,
+      "bucket": "2026-12-21-0"
     }
   }
 }
