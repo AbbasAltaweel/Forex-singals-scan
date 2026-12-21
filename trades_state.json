@@ -8,11 +8,12 @@
       "sl": 1.4472149719408116,
       "tp1": 1.4403050280591883,
       "tp2": 1.4368500561183766,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1797551327,
       "risk_dist": 0.0034549719408116797,
-      "signal_message_id": 740
+      "signal_message_id": 740,
+      "effective_sl": 1.44376
     },
     "GBP/USD": {
       "symbol": "GBP/USD",
