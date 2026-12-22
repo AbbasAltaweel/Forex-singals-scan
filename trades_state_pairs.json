@@ -1,19 +1,18 @@
 {
   "trades": {
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
-      "direction": "buy",
-      "entry": 104.78908,
-      "sl": 104.39230454854169,
-      "tp1": 105.18585545145831,
-      "tp2": 105.5826309029166,
-      "tp1_hit": true,
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "label": "USD/CAD",
+      "direction": "sell",
+      "entry": 1.43526,
+      "sl": 1.4388643876931115,
+      "tp1": 1.4316556123068884,
+      "tp2": 1.4280512246137769,
+      "tp1_hit": false,
       "trade_type": "Swing",
-      "opened_at": 1797839611,
-      "risk_dist": 0.3967754514583106,
-      "signal_message_id": 317,
-      "effective_sl": 104.78908
+      "opened_at": 1797958418,
+      "risk_dist": 0.003604387693111555,
+      "signal_message_id": 325
     }
   },
   "closed": [
@@ -691,6 +690,15 @@
       "r": 0.5,
       "closed_at": 1797958365,
       "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1797958433,
+      "user_taken": null
     }
   ],
   "last_summary_date": "2026-12-22",
@@ -966,8 +974,8 @@
       "date": "2026-12-18"
     },
     "USD/CAD": {
-      "trend": "buy",
-      "date": "2026-12-21"
+      "trend": null,
+      "date": "2026-12-22"
     }
   },
   "h4_trend_cache": {
@@ -981,7 +989,7 @@
     },
     "USD/CAD": {
       "trend": "sell",
-      "bucket": "2026-12-21-16"
+      "bucket": "2026-12-22-16"
     }
   }
 }
