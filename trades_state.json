@@ -1,20 +1,5 @@
 {
   "trades": {
-    "XAU/USD": {
-      "symbol": "XAU/USD",
-      "label": "GOLD (XAU/USD)",
-      "direction": "sell",
-      "entry": 3628.49305,
-      "sl": 3659.977004104965,
-      "tp1": 3597.009095895035,
-      "tp2": 3565.5251417900704,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1797868697,
-      "risk_dist": 31.48395410496505,
-      "signal_message_id": 750,
-      "effective_sl": 3628.49305
-    },
     "USD/CAD": {
       "symbol": "USD/CAD",
       "label": "USD/CAD",
@@ -1263,10 +1248,19 @@
       "r": -1.0,
       "closed_at": 1797911055,
       "user_taken": null
+    },
+    {
+      "pair": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1797957403,
+      "user_taken": null
     }
   ],
   "last_summary_date": "2026-12-22",
-  "last_heartbeat": 1797911069,
+  "last_heartbeat": 1797957424,
   "session_notices": {
     "London_2026-08-27": true,
     "New York_2026-08-27": true,
@@ -1614,7 +1608,8 @@
     "New York_2026-12-21": true,
     "Sydney_2026-12-21": true,
     "Tokyo_2026-12-21": true,
-    "London_2026-12-22": true
+    "London_2026-12-22": true,
+    "New York_2026-12-22": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-20",
