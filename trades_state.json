@@ -8,11 +8,12 @@
       "sl": 3659.977004104965,
       "tp1": 3597.009095895035,
       "tp2": 3565.5251417900704,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1797868697,
       "risk_dist": 31.48395410496505,
-      "signal_message_id": 750
+      "signal_message_id": 750,
+      "effective_sl": 3628.49305
     },
     "USD/CAD": {
       "symbol": "USD/CAD",
@@ -1612,7 +1613,8 @@
     "London_2026-12-21": true,
     "New York_2026-12-21": true,
     "Sydney_2026-12-21": true,
-    "Tokyo_2026-12-21": true
+    "Tokyo_2026-12-21": true,
+    "London_2026-12-22": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-20",
