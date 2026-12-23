@@ -999,7 +999,8 @@
     "New York_2026-12-22": true,
     "Sydney_2026-12-22": true,
     "Tokyo_2026-12-22": true,
-    "London_2026-12-23": true
+    "London_2026-12-23": true,
+    "New York_2026-12-23": true
   },
   "friday_notice_date": "2026-11-06",
   "sunday_prep_date": "2026-10-11",
