@@ -27,20 +27,6 @@
       "opened_at": 1798027842,
       "risk_dist": 0.0037108038658051345,
       "signal_message_id": 338
-    },
-    "USD/CAD": {
-      "symbol": "USD/CAD",
-      "label": "USD/CAD",
-      "direction": "buy",
-      "entry": 1.43936,
-      "sl": 1.4362091733708597,
-      "tp1": 1.4425108266291402,
-      "tp2": 1.4456616532582804,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798042240,
-      "risk_dist": 0.0031508266291402354,
-      "signal_message_id": 343
     }
   },
   "closed": [
@@ -744,6 +730,15 @@
       "result": "sl",
       "r": -1.0,
       "closed_at": 1798035031,
+      "user_taken": null
+    },
+    {
+      "pair": "USD/CAD",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798048239,
       "user_taken": null
     }
   ],
