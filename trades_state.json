@@ -1,34 +1,5 @@
 {
   "trades": {
-    "USD/CAD": {
-      "symbol": "USD/CAD",
-      "label": "USD/CAD",
-      "direction": "sell",
-      "entry": 1.43687,
-      "sl": 1.4404570137505197,
-      "tp1": 1.4332829862494805,
-      "tp2": 1.4296959724989606,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1797893770,
-      "risk_dist": 0.0035870137505196187,
-      "signal_message_id": 752,
-      "effective_sl": 1.43687
-    },
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "sell",
-      "entry": 1.27622,
-      "sl": 1.2799350895800907,
-      "tp1": 1.272504910419909,
-      "tp2": 1.2687898208398183,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798028118,
-      "risk_dist": 0.0037150895800908135,
-      "signal_message_id": 765
-    },
     "XAU/USD": {
       "symbol": "XAU/USD",
       "label": "GOLD (XAU/USD)",
@@ -1312,6 +1283,24 @@
       "result": "breakeven",
       "r": 0.5,
       "closed_at": 1798094727,
+      "user_taken": null
+    },
+    {
+      "pair": "USD/CAD",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1798124431,
+      "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798124438,
       "user_taken": null
     }
   ],
