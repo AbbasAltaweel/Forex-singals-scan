@@ -27,6 +27,20 @@
       "opened_at": 1798028118,
       "risk_dist": 0.0037150895800908135,
       "signal_message_id": 765
+    },
+    "XAU/USD": {
+      "symbol": "XAU/USD",
+      "label": "GOLD (XAU/USD)",
+      "direction": "buy",
+      "entry": 3654.38018,
+      "sl": 3616.8945440473876,
+      "tp1": 3691.8658159526126,
+      "tp2": 3729.351451905225,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1798095645,
+      "risk_dist": 37.48563595261248,
+      "signal_message_id": 776
     }
   },
   "closed": [
@@ -1664,7 +1678,7 @@
   "daily_trend_cache": {
     "XAU/USD": {
       "trend": "sell",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     "USD/CAD": {
       "trend": "buy",
@@ -1678,7 +1692,7 @@
   "h4_trend_cache": {
     "XAU/USD": {
       "trend": "buy",
-      "bucket": "2026-12-23-20"
+      "bucket": "2026-12-24-4"
     },
     "USD/CAD": {
       "trend": "sell",
