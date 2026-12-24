@@ -1305,7 +1305,7 @@
       "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-23",
+  "last_summary_date": "2026-12-24",
   "last_heartbeat": 1798046142,
   "session_notices": {
     "London_2026-08-27": true,
@@ -1660,7 +1660,8 @@
     "Tokyo_2026-12-22": true,
     "London_2026-12-23": true,
     "New York_2026-12-23": true,
-    "Sydney_2026-12-23": true
+    "Sydney_2026-12-23": true,
+    "Tokyo_2026-12-23": true
   },
   "friday_notice_date": "2026-11-13",
   "sunday_prep_date": "2026-12-20",
