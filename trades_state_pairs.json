@@ -1031,8 +1031,8 @@
       "date": "2026-12-23"
     },
     "USD/CAD": {
-      "trend": "buy",
-      "date": "2026-12-23"
+      "trend": null,
+      "date": "2026-12-24"
     }
   },
   "h4_trend_cache": {
@@ -1046,7 +1046,7 @@
     },
     "USD/CAD": {
       "trend": null,
-      "bucket": "2026-12-23-16"
+      "bucket": "2026-12-24-12"
     }
   }
 }
