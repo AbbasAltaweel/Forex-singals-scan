@@ -13,6 +13,20 @@
       "opened_at": 1798027842,
       "risk_dist": 0.0037108038658051345,
       "signal_message_id": 338
+    },
+    "AUD/JPY": {
+      "symbol": "AUD/JPY",
+      "label": "AUD/JPY",
+      "direction": "buy",
+      "entry": 105.52217,
+      "sl": 105.17481910247591,
+      "tp1": 105.8695208975241,
+      "tp2": 106.21687179504818,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1798087242,
+      "risk_dist": 0.34735089752409465,
+      "signal_message_id": 354
     }
   },
   "closed": [
@@ -1008,8 +1022,8 @@
   "telegram_offset": 137009914,
   "daily_trend_cache": {
     "AUD/JPY": {
-      "trend": null,
-      "date": "2026-12-22"
+      "trend": "buy",
+      "date": "2026-12-24"
     },
     "GBP/USD": {
       "trend": "sell",
@@ -1023,7 +1037,7 @@
   "h4_trend_cache": {
     "AUD/JPY": {
       "trend": "buy",
-      "bucket": "2026-12-22-16"
+      "bucket": "2026-12-24-4"
     },
     "GBP/USD": {
       "trend": "sell",
