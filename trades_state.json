@@ -27,20 +27,6 @@
       "opened_at": 1798125350,
       "risk_dist": 0.003533329759455528,
       "signal_message_id": 782
-    },
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "buy",
-      "entry": 1.28138,
-      "sl": 1.2775524356012804,
-      "tp1": 1.2852075643987195,
-      "tp2": 1.289035128797439,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798125357,
-      "risk_dist": 0.003827564398719563,
-      "signal_message_id": 783
     }
   },
   "closed": [
@@ -1329,6 +1315,15 @@
       "result": "sl",
       "r": -1.0,
       "closed_at": 1798124438,
+      "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798160440,
       "user_taken": null
     }
   ],
