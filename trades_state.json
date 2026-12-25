@@ -1710,7 +1710,7 @@
     },
     "USD/CAD": {
       "trend": "sell",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "GBP/USD": {
       "trend": "sell",
@@ -1724,7 +1724,7 @@
     },
     "USD/CAD": {
       "trend": "sell",
-      "bucket": "2026-12-24-12"
+      "bucket": "2026-12-25-20"
     },
     "GBP/USD": {
       "trend": "buy",
