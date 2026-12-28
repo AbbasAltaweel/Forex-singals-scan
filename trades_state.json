@@ -13,20 +13,6 @@
       "opened_at": 1798424120,
       "risk_dist": 0.00347225491628822,
       "signal_message_id": 809
-    },
-    "XAU/USD": {
-      "symbol": "XAU/USD",
-      "label": "GOLD (XAU/USD)",
-      "direction": "sell",
-      "entry": 3593.30042,
-      "sl": 3615.7622109995614,
-      "tp1": 3570.8386290004387,
-      "tp2": 3548.376838000878,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798427739,
-      "risk_dist": 22.461790999561345,
-      "signal_message_id": 811
     }
   },
   "closed": [
@@ -1396,6 +1382,15 @@
       "result": "sl",
       "r": -1.0,
       "closed_at": 1798426841,
+      "user_taken": null
+    },
+    {
+      "pair": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798434042,
       "user_taken": null
     }
   ],
