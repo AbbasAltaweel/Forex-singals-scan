@@ -1,19 +1,5 @@
 {
   "trades": {
-    "XAU/USD": {
-      "symbol": "XAU/USD",
-      "label": "GOLD (XAU/USD)",
-      "direction": "sell",
-      "entry": 3617.48345,
-      "sl": 3636.6942871382416,
-      "tp1": 3598.2726128617587,
-      "tp2": 3579.0617757235173,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798423240,
-      "risk_dist": 19.21083713824146,
-      "signal_message_id": 808
-    },
     "GBP/USD": {
       "symbol": "GBP/USD",
       "label": "GBP/USD",
@@ -1387,6 +1373,15 @@
       "result": "sl",
       "r": -1.0,
       "closed_at": 1798422332,
+      "user_taken": null
+    },
+    {
+      "pair": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798426841,
       "user_taken": null
     }
   ],
