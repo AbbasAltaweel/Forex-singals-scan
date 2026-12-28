@@ -1,5 +1,20 @@
 {
-  "trades": {},
+  "trades": {
+    "XAU/USD": {
+      "symbol": "XAU/USD",
+      "label": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "entry": 3624.74613,
+      "sl": 3633.611280842079,
+      "tp1": 3615.880979157921,
+      "tp2": 3607.0158283158416,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1798416038,
+      "risk_dist": 8.865150842078947,
+      "signal_message_id": 801
+    }
+  },
   "closed": [
     {
       "pair": "GOLD (XAU/USD)",
@@ -1334,7 +1349,7 @@
       "user_taken": null
     }
   ],
-  "last_summary_date": "2026-12-27",
+  "last_summary_date": "2026-12-28",
   "last_heartbeat": 1798408845,
   "session_notices": {
     "London_2026-08-27": true,
@@ -1699,7 +1714,8 @@
     "New York_2026-12-25": true,
     "Sydney_2026-12-27": true,
     "London_2026-12-27": true,
-    "New York_2026-12-27": true
+    "New York_2026-12-27": true,
+    "Tokyo_2026-12-27": true
   },
   "friday_notice_date": "2026-12-25",
   "sunday_prep_date": "2026-12-27",
@@ -1707,7 +1723,7 @@
   "daily_trend_cache": {
     "XAU/USD": {
       "trend": "sell",
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     },
     "USD/CAD": {
       "trend": "sell",
@@ -1721,7 +1737,7 @@
   "h4_trend_cache": {
     "XAU/USD": {
       "trend": "sell",
-      "bucket": "2026-12-27-20"
+      "bucket": "2026-12-28-0"
     },
     "USD/CAD": {
       "trend": null,
