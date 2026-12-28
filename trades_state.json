@@ -1,5 +1,20 @@
 {
-  "trades": {},
+  "trades": {
+    "XAU/USD": {
+      "symbol": "XAU/USD",
+      "label": "GOLD (XAU/USD)",
+      "direction": "sell",
+      "entry": 3619.63857,
+      "sl": 3630.2650743539148,
+      "tp1": 3609.0120656460854,
+      "tp2": 3598.3855612921707,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1798417843,
+      "risk_dist": 10.626504353914697,
+      "signal_message_id": 804
+    }
+  },
   "closed": [
     {
       "pair": "GOLD (XAU/USD)",
