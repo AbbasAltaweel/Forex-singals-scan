@@ -1,19 +1,5 @@
 {
   "trades": {
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "buy",
-      "entry": 1.28023,
-      "sl": 1.2763953850541552,
-      "tp1": 1.2840646149458448,
-      "tp2": 1.2878992298916894,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798150842,
-      "risk_dist": 0.0038346149458448053,
-      "signal_message_id": 367
-    },
     "AUD/JPY": {
       "symbol": "AUD/JPY",
       "label": "AUD/JPY",
@@ -784,6 +770,15 @@
       "result": "breakeven",
       "r": 0.5,
       "closed_at": 1798409432,
+      "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798430442,
       "user_taken": null
     }
   ],
