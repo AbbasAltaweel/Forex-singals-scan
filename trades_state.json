@@ -13,6 +13,20 @@
       "opened_at": 1798423240,
       "risk_dist": 19.21083713824146,
       "signal_message_id": 808
+    },
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "label": "GBP/USD",
+      "direction": "sell",
+      "entry": 1.27733,
+      "sl": 1.2808022549162883,
+      "tp1": 1.2738577450837119,
+      "tp2": 1.2703854901674236,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1798424120,
+      "risk_dist": 0.00347225491628822,
+      "signal_message_id": 809
     }
   },
   "closed": [
@@ -1758,7 +1772,7 @@
     },
     "GBP/USD": {
       "trend": "sell",
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     }
   },
   "h4_trend_cache": {
@@ -1771,8 +1785,8 @@
       "bucket": "2026-12-28-0"
     },
     "GBP/USD": {
-      "trend": "buy",
-      "bucket": "2026-12-25-8"
+      "trend": "sell",
+      "bucket": "2026-12-28-0"
     }
   }
 }
