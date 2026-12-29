@@ -1,19 +1,5 @@
 {
   "trades": {
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "sell",
-      "entry": 1.27591,
-      "sl": 1.279367401245822,
-      "tp1": 1.2724525987541782,
-      "tp2": 1.2689951975083562,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798431038,
-      "risk_dist": 0.003457401245821945,
-      "signal_message_id": 384
-    },
     "USD/CAD": {
       "symbol": "USD/CAD",
       "label": "USD/CAD",
@@ -816,6 +802,15 @@
       "result": "sl",
       "r": -1.0,
       "closed_at": 1798472439,
+      "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798533040,
       "user_taken": null
     }
   ],
