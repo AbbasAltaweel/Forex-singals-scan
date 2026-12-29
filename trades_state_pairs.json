@@ -8,11 +8,12 @@
       "sl": 1.4325849913975373,
       "tp1": 1.4387350086024626,
       "tp2": 1.4418100172049253,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1798444226,
       "risk_dist": 0.003075008602462681,
-      "signal_message_id": 386
+      "signal_message_id": 386,
+      "effective_sl": 1.43566
     },
     "AUD/JPY": {
       "symbol": "AUD/JPY",
