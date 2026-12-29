@@ -8,11 +8,12 @@
       "sl": 1.2808022549162883,
       "tp1": 1.2738577450837119,
       "tp2": 1.2703854901674236,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1798424120,
       "risk_dist": 0.00347225491628822,
-      "signal_message_id": 809
+      "signal_message_id": 809,
+      "effective_sl": 1.27733
     },
     "USD/CAD": {
       "symbol": "USD/CAD",
