@@ -14,21 +14,6 @@
       "risk_dist": 0.00347225491628822,
       "signal_message_id": 809
     },
-    "USD/CAD": {
-      "symbol": "USD/CAD",
-      "label": "USD/CAD",
-      "direction": "buy",
-      "entry": 1.43555,
-      "sl": 1.4325924913975372,
-      "tp1": 1.438507508602463,
-      "tp2": 1.441465017204926,
-      "tp1_hit": true,
-      "trade_type": "Swing",
-      "opened_at": 1798442134,
-      "risk_dist": 0.0029575086024629105,
-      "signal_message_id": 815,
-      "effective_sl": 1.43555
-    },
     "XAU/USD": {
       "symbol": "XAU/USD",
       "label": "GOLD (XAU/USD)",
@@ -1429,6 +1414,15 @@
       "result": "breakeven",
       "r": 0.5,
       "closed_at": 1798467327,
+      "user_taken": null
+    },
+    {
+      "pair": "USD/CAD",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "breakeven",
+      "r": 0.5,
+      "closed_at": 1798551034,
       "user_taken": null
     }
   ],
