@@ -36,11 +36,12 @@
       "sl": 105.89048368636661,
       "tp1": 105.0229563136334,
       "tp2": 104.58919262726681,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1798607435,
       "risk_dist": 0.43376368636660345,
-      "signal_message_id": 420
+      "signal_message_id": 420,
+      "effective_sl": 105.45672
     }
   },
   "closed": [
