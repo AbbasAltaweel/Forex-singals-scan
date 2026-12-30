@@ -1,19 +1,5 @@
 {
   "trades": {
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
-      "direction": "buy",
-      "entry": 105.82742,
-      "sl": 105.39086320606347,
-      "tp1": 106.26397679393654,
-      "tp2": 106.70053358787305,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798485041,
-      "risk_dist": 0.436556793936532,
-      "signal_message_id": 393
-    },
     "USD/CAD": {
       "symbol": "USD/CAD",
       "label": "USD/CAD",
@@ -852,6 +838,15 @@
       "result": "breakeven",
       "r": 0.5,
       "closed_at": 1798569636,
+      "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "buy",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798606842,
       "user_taken": null
     }
   ],
