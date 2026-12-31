@@ -8,11 +8,12 @@
       "sl": 1.438333979103237,
       "tp1": 1.445346020896763,
       "tp2": 1.448852041793526,
-      "tp1_hit": false,
+      "tp1_hit": true,
       "trade_type": "Swing",
       "opened_at": 1798601965,
       "risk_dist": 0.0035060208967629958,
-      "signal_message_id": 842
+      "signal_message_id": 842,
+      "effective_sl": 1.44184
     },
     "XAU/USD": {
       "symbol": "XAU/USD",
