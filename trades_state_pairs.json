@@ -13,6 +13,20 @@
       "opened_at": 1798737055,
       "risk_dist": 0.0048088717422574145,
       "signal_message_id": 445
+    },
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "label": "USD/CAD",
+      "direction": "buy",
+      "entry": 1.44556,
+      "sl": 1.4410510719813738,
+      "tp1": 1.450068928018626,
+      "tp2": 1.4545778560372522,
+      "tp1_hit": false,
+      "trade_type": "Swing",
+      "opened_at": 1798737635,
+      "risk_dist": 0.004508928018626124,
+      "signal_message_id": 447
     }
   },
   "closed": [
@@ -1184,8 +1198,8 @@
       "date": "2026-12-31"
     },
     "USD/CAD": {
-      "trend": "sell",
-      "date": "2026-12-29"
+      "trend": "buy",
+      "date": "2026-12-31"
     }
   },
   "h4_trend_cache": {
@@ -1199,7 +1213,7 @@
     },
     "USD/CAD": {
       "trend": "buy",
-      "bucket": "2026-12-29-16"
+      "bucket": "2026-12-31-16"
     }
   }
 }
