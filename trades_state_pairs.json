@@ -27,20 +27,6 @@
       "opened_at": 1798571217,
       "risk_dist": 0.004578960218970973,
       "signal_message_id": 413
-    },
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "label": "AUD/JPY",
-      "direction": "sell",
-      "entry": 105.02515,
-      "sl": 105.43924572938978,
-      "tp1": 104.61105427061021,
-      "tp2": 104.19695854122041,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798660224,
-      "risk_dist": 0.41409572938978556,
-      "signal_message_id": 428
     }
   },
   "closed": [
@@ -870,6 +856,15 @@
       "result": "breakeven",
       "r": 0.5,
       "closed_at": 1798659633,
+      "user_taken": null
+    },
+    {
+      "pair": "AUD/JPY",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798686040,
       "user_taken": null
     }
   ],
