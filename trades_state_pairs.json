@@ -13,20 +13,6 @@
       "opened_at": 1798570237,
       "risk_dist": 0.004220953683605311,
       "signal_message_id": 412
-    },
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "label": "GBP/USD",
-      "direction": "sell",
-      "entry": 1.26864,
-      "sl": 1.272794809110201,
-      "tp1": 1.264485190889799,
-      "tp2": 1.2603303817795979,
-      "tp1_hit": false,
-      "trade_type": "Swing",
-      "opened_at": 1798705825,
-      "risk_dist": 0.004154809110201052,
-      "signal_message_id": 439
     }
   },
   "closed": [
@@ -874,6 +860,15 @@
       "result": "breakeven",
       "r": 0.5,
       "closed_at": 1798705240,
+      "user_taken": null
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "sell",
+      "trade_type": "Swing",
+      "result": "sl",
+      "r": -1.0,
+      "closed_at": 1798711232,
       "user_taken": null
     }
   ],
